@@ -1,14 +1,14 @@
 {
-  "version": "0.3.73",
-  "notes": "Les SMS ne s’arrêtent plus : un SMS en échec ou un téléphone retiré ne bloque plus l’envoi des autres SMS ni les appels. Les SMS partent un par un, toutes les 30 secondes. Vos données sont conservées.",
+  "version": "0.3.74",
+  "notes": "Le lecteur de code-barres écrit toujours les chiffres, même sur un clavier français : plus de lettres accentuées à la place du code. Les lecteurs qui marchaient déjà ne changent pas. Vos données sont conservées.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTXdpcFFFL0VpaFpJTnIyVlpkUTJQMVVWN1pBclpKbUV5QytSbjRqQWdndEFQQ0tZbSthRnJKQXZkRlZFcjdjWEF6aEhyNGluRHh4YTc4VnNNeXp0d0NvNFA2MW9IUXdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzIyMDY3CWZpbGU6Q2hlY2stUHJvLTAuMy43My14NjQtc2V0dXAuZXhlCm85bDNvTGdnVlNvOEVlbzNYcEhKdkRDK3lZTHV3RStkSU9OanBGZmgyYW4zM2h1dWx5eXJXNDNEcXZ2cFdUc2UxUDJHQkdpOHp5NnZsZzJheFh2a0R3PT0K",
-      "url": "https://github.com/medrafabbgh-lgtm/check-pro-downloads/releases/download/original-v0.3.73/Check-Pro-0.3.73-x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTXdpcFFFL0VpaFJNMzNpNk5qdGovWUFTSmtOWjdnc2xZQzFOQVd0TnJaSjU5cHRiN3BYMlYzRHR3aXVYWWw0Um9PQmtXUDV3OHhoTkczSkQ5QXJmL1J4T2RXRFNvcVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODc2OTc5CWZpbGU6Q2hlY2stUHJvLTAuMy43NC14NjQtc2V0dXAuZXhlCmRJNWJPOVRsc0hFVnlEZXVJUmJaRmVXNm9zNzMyY2J2WFJuMTQva2YvZEFPZHEvL3dZNEluMm5mY3pYaDFxd0YxNllKZHN5aEh6dTNqUWJDT0Q0S0FnPT0K",
+      "url": "https://github.com/medrafabbgh-lgtm/check-pro-downloads/releases/download/original-v0.3.74/Check-Pro-0.3.74-x64-setup.exe"
     }
   },
-  "sha256": "35e11310ebb43887995a12bcb714f0af333b2f204f4baa756ead9afe9361ac15",
-  "size_bytes": 57083986,
-  "metadata_signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTXdpcFFFL0VpaFk3SGRINWdtWEVHc0hvUnBKVmlKQ2JWbWwrZi9xTDRiU2EvcFgzMVFvNTQzT0Y1dCtONDQwejlLV1QzTm1zWjMvcWZ1by9DYjRhRTlnU3FVRzQrVGdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzIyMDY4CWZpbGU6ZGVza3RvcC1yZWxlYXNlLWVudmVsb3BlLnR4dApoZERNalRsaHI0Q2doVnNDZDlsM2QvWTlCMG5ZeWlWWGt1VTFINk9PdmZQRENta0JNRHJLNjNEcEhJZVhDSTRROXkyMnZyV0VQdXlrT1UyRWI3ei9Edz09Cg==",
+  "sha256": "abc3a2cd702b6217bedac346e7f32236371eb6b42bdb0f761a4f990dac708d17",
+  "size_bytes": 57079943,
+  "metadata_signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTXdpcFFFL0VpaFhTU0lpN0JXNzBYa0VYY2Y4d3VVVTRsa2JWK3JaUmpPZEJZOTQ2bzRBdmhQcXp1aldKb0N4R2hrbUNCUDBabkRRQ2J0OG40SmI0UGVQK3ZVQjNRUmdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODc2OTgwCWZpbGU6ZGVza3RvcC1yZWxlYXNlLWVudmVsb3BlLnR4dAo4Y3E0RUFWQXR3dkh5Q3FYazhQNkRHR3IvMHhOMDlGSG1XWjlsZTExZWFxVlY2Z0kzSkIza09KYzhXc2U2dlM5TTZtbWQ2aFdQTkJPTy9xV0hnc25CZz09Cg==",
   "required": false
 }
