@@ -1,14 +1,14 @@
 {
-  "version": "0.3.74",
-  "notes": "Le lecteur de code-barres écrit toujours les chiffres, même sur un clavier français : plus de lettres accentuées à la place du code. Les lecteurs qui marchaient déjà ne changent pas. Vos données sont conservées.",
+  "version": "0.3.75",
+  "notes": "Scanner : les douchettes réglées en français sont lues correctement, même avec Verr. Maj. Les chiffres ne deviennent plus des accents dans la Caisse. Vos données sont conservées.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTXdpcFFFL0VpaFJNMzNpNk5qdGovWUFTSmtOWjdnc2xZQzFOQVd0TnJaSjU5cHRiN3BYMlYzRHR3aXVYWWw0Um9PQmtXUDV3OHhoTkczSkQ5QXJmL1J4T2RXRFNvcVE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODc2OTc5CWZpbGU6Q2hlY2stUHJvLTAuMy43NC14NjQtc2V0dXAuZXhlCmRJNWJPOVRsc0hFVnlEZXVJUmJaRmVXNm9zNzMyY2J2WFJuMTQva2YvZEFPZHEvL3dZNEluMm5mY3pYaDFxd0YxNllKZHN5aEh6dTNqUWJDT0Q0S0FnPT0K",
-      "url": "https://github.com/medrafabbgh-lgtm/check-pro-downloads/releases/download/original-v0.3.74/Check-Pro-0.3.74-x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTXdpcFFFL0VpaGNCUlh2bEtVUGpSTnRIUFhxMklrZUFyYlBzWTgvTGIwS0x6NzRjaWlqZW14VmNqanJxQ1cwTFlmQW1XNzMxWUh4R1RCVFNoTElSTzFKKzZRWlE4dFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY1OTQ1CWZpbGU6Q2hlY2stUHJvLTAuMy43NS14NjQtc2V0dXAuZXhlCk1OeUJGQk1taFRyYklKYUtWT2hMOHV6dk03WVUyckhKVGFqeStDQ0xGK0RUdnBTVkVCT0hpODdtRXhBUDN5RVZBSlpxRExvMTN2c25xSXFmTk1VZ0RRPT0K",
+      "url": "https://github.com/medrafabbgh-lgtm/check-pro-downloads/releases/download/original-v0.3.75/Check-Pro-0.3.75-x64-setup.exe"
     }
   },
-  "sha256": "abc3a2cd702b6217bedac346e7f32236371eb6b42bdb0f761a4f990dac708d17",
-  "size_bytes": 57079943,
-  "metadata_signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTXdpcFFFL0VpaFhTU0lpN0JXNzBYa0VYY2Y4d3VVVTRsa2JWK3JaUmpPZEJZOTQ2bzRBdmhQcXp1aldKb0N4R2hrbUNCUDBabkRRQ2J0OG40SmI0UGVQK3ZVQjNRUmdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODc2OTgwCWZpbGU6ZGVza3RvcC1yZWxlYXNlLWVudmVsb3BlLnR4dAo4Y3E0RUFWQXR3dkh5Q3FYazhQNkRHR3IvMHhOMDlGSG1XWjlsZTExZWFxVlY2Z0kzSkIza09KYzhXc2U2dlM5TTZtbWQ2aFdQTkJPTy9xV0hnc25CZz09Cg==",
+  "sha256": "2545a74e1ea867adba58becf2e4bd4681508dffc682a3e7eeaff5922a14a64b0",
+  "size_bytes": 57083917,
+  "metadata_signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTXdpcFFFL0VpaGVLNTJwektKMEcxMFBtNE1wQmhRZVEzMFhwZldTZ2RnUzZ3ZEFXY3hGejBKMGFnRmZyK3ZDdXdUdVU2VmRrbDJnRlFYaUhhc211NGVTY3ovUmtPRndvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTY1OTQ2CWZpbGU6ZGVza3RvcC1yZWxlYXNlLWVudmVsb3BlLnR4dAo5V3RyZ3ZoUll2OWNENHhXQmhHSlQ5RXl0WTFLWnJ2dnR3ZGdVQy9IZ2g2RWYwVWdvL1p0NTJIUlAwWDVyMkdpdmZYMEhlRWpsOXB6R1R4RlVaK1VEUT09Cg==",
   "required": false
 }
