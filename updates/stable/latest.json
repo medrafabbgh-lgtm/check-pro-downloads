@@ -1,14 +1,14 @@
 {
-  "version": "0.3.82",
-  "notes": "Bureau à distance : l'écran d'ouverture propose UnlockTool et TSM-PRO, et l'outil choisi s'ouvre directement sur le bureau distant. Le bureau et le bouton « Retour » ne sont plus cachés par la barre du haut et le dock. Nouvelle option : ouvrir cet écran au démarrage de Check Pro.",
+  "version": "0.3.83",
+  "notes": "Bureau à distance : nouvel écran « C'est votre tour » : l'outil choisi (UnlockTool ou TSM-PRO) au centre avec son logo animé, et l'état du téléphone en bas. Le même écran reste jusqu'à l'ouverture du bureau.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTXdpcFFFL0VpaGQ3V3RXeFl1TVpwVjFnSXltM3d1a2tSN1BXYXVsWG1sUHM2MzdveVBHRGVIWHdIZGFWTnNQWTVYWFA4ZkN0VkZYaHVSQWFNTXJldUtsZVhzejRNS0FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjc5NDc0CWZpbGU6Q2hlY2stUHJvLTAuMy44Mi14NjQtc2V0dXAuZXhlCjlrWGxVeXdwd0VKTXVyMVZ1RzRidXJ3bEV6c2lJRHM4RG5JRGZKMWlmVkNJNFZmMEJyc3A3R3gxSVA5cW9oeTdOZHU5WjBXclRYZ2J4UW1yaklNa0F3PT0K",
-      "url": "https://github.com/medrafabbgh-lgtm/check-pro-downloads/releases/download/original-v0.3.82/Check-Pro-0.3.82-x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTXdpcFFFL0VpaFI3R0VrNDA0UnJCNHU0RjhIUEpnM3phTG8ydnBzQytpMHp0d2RGZjN6RldiOUQ1QzdFU0xKSkpkdTU4bVZqaHd4V1BtL3pUWmhNTklMYUlpcDlxRHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzUzNTcxCWZpbGU6Q2hlY2stUHJvLTAuMy44My14NjQtc2V0dXAuZXhlClcyYVRkK2VaSGM5dEY1eXl4YnhpQ3FNbHpvYmw4ZkIzenJYUW44cEUyQVNCNGxyUU1lemxldTlqUERGNTNIaU85OTFwcWJmcTRGQXdTNGlNcnlqbERnPT0K",
+      "url": "https://github.com/medrafabbgh-lgtm/check-pro-downloads/releases/download/original-v0.3.83/Check-Pro-0.3.83-x64-setup.exe"
     }
   },
-  "sha256": "65ef713549207d73014d7a4aa70581350cc46eae704f9939f8aa6bb03898e8af",
-  "size_bytes": 60520948,
-  "metadata_signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTXdpcFFFL0VpaGJjaGdmbHA1Z2JiRFJCdy9aQnZRL0J2UjBxTEpCQVovbTdNamF2c2VONm1ZckhKMmg2SnRBQkJGSDUvd0h2czdGS3RpRFFKYWZicWtoeUt5RVBmMXc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mjc5NDc0CWZpbGU6ZGVza3RvcC1yZWxlYXNlLWVudmVsb3BlLnR4dApQdXJrYUIzOUR1T0RNZXovSEIzRWhaaFpDb2EydkdyN1lGTmNweTN3UHd6Wm5ZQ1R1aUhnNXpxZVlTeHdUcVNXWGZUSS9lVnpZREhldVJDaFNDVzFBZz09Cg==",
+  "sha256": "2f10ce07c79bf7cfc39c83ea35c8f781dd324d7afe008d8a7fc20686fa5f5797",
+  "size_bytes": 60521894,
+  "metadata_signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTXdpcFFFL0VpaFZDUVRyaDVCQUtUUDA2QzgrdllJY25KeXh3UU8zRHVxOXlQK05hdWhwMjE1WWxvaVpNNGZzN3BWQ2hJSXQ5Qm5UbEx1OTB2c0U0NEZ5MXVUd3IxMkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzUzNTcyCWZpbGU6ZGVza3RvcC1yZWxlYXNlLWVudmVsb3BlLnR4dApTWXoweVcrQ2k1clFJVi9oclFISFJDRitITFVqeUZBcE9LOVY5WHpoeGQ0RmgwNWg2ek14MlorRm1WMy8wbld3cE9La2djWDZNN0dJZlpxVmVWdHVCZz09Cg==",
   "required": false
 }
