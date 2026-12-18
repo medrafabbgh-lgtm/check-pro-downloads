@@ -1,14 +1,14 @@
 {
-  "version": "0.3.83",
-  "notes": "Bureau à distance : nouvel écran « C'est votre tour » : l'outil choisi (UnlockTool ou TSM-PRO) au centre avec son logo animé, et l'état du téléphone en bas. Le même écran reste jusqu'à l'ouverture du bureau.",
+  "version": "0.3.89",
+  "notes": "Bureau à distance : Borneo Schematics à côté de l'outil de flash. Pendant votre tour, « Borneo » dans la barre d'outils (ou « + Borneo » sur l'écran d'ouverture) l'ouvre à côté d'UnlockTool / TSM-PRO sans terminer le tour. En file d'attente, « Ouvrir Borneo » l'ouvre sur le bureau de ce PC quand le PC enseignant en propose un.",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTXdpcFFFL0VpaFI3R0VrNDA0UnJCNHU0RjhIUEpnM3phTG8ydnBzQytpMHp0d2RGZjN6RldiOUQ1QzdFU0xKSkpkdTU4bVZqaHd4V1BtL3pUWmhNTklMYUlpcDlxRHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzUzNTcxCWZpbGU6Q2hlY2stUHJvLTAuMy44My14NjQtc2V0dXAuZXhlClcyYVRkK2VaSGM5dEY1eXl4YnhpQ3FNbHpvYmw4ZkIzenJYUW44cEUyQVNCNGxyUU1lemxldTlqUERGNTNIaU85OTFwcWJmcTRGQXdTNGlNcnlqbERnPT0K",
-      "url": "https://github.com/medrafabbgh-lgtm/check-pro-downloads/releases/download/original-v0.3.83/Check-Pro-0.3.83-x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTXdpcFFFL0VpaFlFLzNCcGRqM2hNT0hKMGw4cTBUQ3VqU213MktSL0pQQnFOZVdVaStTUThsVXc0Rkx4RTlaclNoMmtBYWtVb0J1ZHE2Z2Zlb1VFVGw4UHpPOEdaSUE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjEzNzkxCWZpbGU6Q2hlY2stUHJvLTAuMy44OS14NjQtc2V0dXAuZXhlClFBbFB3aUVzeVEwMVJmTTZ0b1AyZkVTUVNobERsblZXeEY1TVg3Z2pzS2RzMmluNUtXeFRFOGVzeHUxR2J4dUlHYk9tZkNSbmJ5RDRoUGttRFBnU0FBPT0K",
+      "url": "https://github.com/medrafabbgh-lgtm/check-pro-downloads/releases/download/original-v0.3.89/Check-Pro-0.3.89-x64-setup.exe"
     }
   },
-  "sha256": "2f10ce07c79bf7cfc39c83ea35c8f781dd324d7afe008d8a7fc20686fa5f5797",
-  "size_bytes": 60521894,
-  "metadata_signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTXdpcFFFL0VpaFZDUVRyaDVCQUtUUDA2QzgrdllJY25KeXh3UU8zRHVxOXlQK05hdWhwMjE1WWxvaVpNNGZzN3BWQ2hJSXQ5Qm5UbEx1OTB2c0U0NEZ5MXVUd3IxMkE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MzUzNTcyCWZpbGU6ZGVza3RvcC1yZWxlYXNlLWVudmVsb3BlLnR4dApTWXoweVcrQ2k1clFJVi9oclFISFJDRitITFVqeUZBcE9LOVY5WHpoeGQ0RmgwNWg2ek14MlorRm1WMy8wbld3cE9La2djWDZNN0dJZlpxVmVWdHVCZz09Cg==",
+  "sha256": "64ea014de83209bbb93d7f67374562e064029ed9fe0d5d0a3a3984eea487532d",
+  "size_bytes": 67329554,
+  "metadata_signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUTXdpcFFFL0VpaFlHLzRsT1NXS1RXUFREaW4vcmxPYzJMblVGNkV6VStqNnhiNzhvanJGdkwvY2RBS2RxWllRTjZ6WEtTOTlRUUpGWHZBc01XeXdBczlTL2ZzWWkzUEE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NjEzNzkxCWZpbGU6ZGVza3RvcC1yZWxlYXNlLWVudmVsb3BlLnR4dApGVUQ2a2RVTGJlVjlWY05jNWFZd2Zqc05Mb0htbzVmMk93N1F5VnY3Y0FVdDBiM3A2WDRMTjBrK3FqaDQ5N1pwYlJlMGhTTWNUczdNekZURjNMV09BUT09Cg==",
   "required": false
 }
